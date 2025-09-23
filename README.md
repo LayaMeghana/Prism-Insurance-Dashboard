@@ -15,7 +15,7 @@ Which policy types generate the highest premium revenue?
 
 How are claims distributed across statuses (Settled, Pending, Rejected)?
 
-What are the patterns of claims across customer demographics (age, gender)?
+What are the patterns of claims across customer demographics (age)?
 
 How many policies are active vs inactive?
 
@@ -69,7 +69,7 @@ Helped operations prioritize pending claims.
 
 Customer Demographics Insights:
 
-Grouped customers by Age Group and Gender.
+Grouped customers by Age Group.
 
 Analyzed claim patterns across these categories to reveal high-risk groups.
 
@@ -93,7 +93,7 @@ Operations: Resolve pending/rejected claims faster.
 
 Risk & Audit: Access record-level data for compliance and fraud detection.
 
-Customer Insights: Understand claim patterns by age and gender.
+Customer Insights: Understand claim patterns by age.
 
 ## Tech & Skills Used
 
