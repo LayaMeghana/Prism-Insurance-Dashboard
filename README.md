@@ -55,25 +55,25 @@ Premium by Policy Type = CALCULATE([Total Premium], ALLEXCEPT(Claims, Claims[Pol
 
 ## Requirements Fulfilled
 
-Premium Revenue Analysis
+Premium Revenue Analysis:
 
 Identified which policy types generate the highest and lowest premiums.
 
 Built bar charts and KPIs to show contribution by product line.
 
-Claims Status Tracking
+Claims Status Tracking:
 
 Designed visuals to monitor claims by status (Settled, Pending, Rejected).
 
 Helped operations prioritize pending claims.
 
-Customer Demographics Insights
+Customer Demographics Insights:
 
 Grouped customers by Age Group and Gender.
 
 Analyzed claim patterns across these categories to reveal high-risk groups.
 
-Policy Activity Monitoring
+Policy Activity Monitoring:
 
 Created a calculated field for Active vs Inactive Policies.
 
